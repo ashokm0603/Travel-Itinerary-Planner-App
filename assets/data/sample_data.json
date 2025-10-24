@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "title": "Blue Chair",
+    "subtitle": "Comfortable modern",
+    "image": "assets/images/chair_1.png",
+    "price": 129.99,
+    "description": "A comfy blue chair designed according to Figma spec."
+  },
+  {
+    "id": "2",
+    "title": "Minimal Lamp",
+    "subtitle": "Soft warm light",
+    "image": "assets/images/lamp_1.png",
+    "price": 49.99,
+    "description": "A sleek lamp with dimmable settings."
+  }
+]
